@@ -1,0 +1,1276 @@
+[
+  {
+    "ContainingType": "Seguros.Controllers.Aseguradora_Controller.AseguradorasController",
+    "Method": "GetAll",
+    "RelativePath": "api/Aseguradoras",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Aseguradora_Controller.AseguradorasController",
+    "Method": "Create",
+    "RelativePath": "api/Aseguradoras",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Aseguradora.CreateAseguradoraDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Aseguradora_Controller.AseguradorasController",
+    "Method": "GetById",
+    "RelativePath": "api/Aseguradoras/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Aseguradora_Controller.AseguradorasController",
+    "Method": "Update",
+    "RelativePath": "api/Aseguradoras/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Aseguradora.UpdateAseguradoraDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Aseguradora_Controller.AseguradorasController",
+    "Method": "Delete",
+    "RelativePath": "api/Aseguradoras/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cliente_Controller.ClientesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cliente_Controller.ClientesController",
+    "Method": "Create",
+    "RelativePath": "api/Clientes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Cliente.CreateClienteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cliente_Controller.ClientesController",
+    "Method": "GetById",
+    "RelativePath": "api/Clientes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cliente_Controller.ClientesController",
+    "Method": "Update",
+    "RelativePath": "api/Clientes/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Cliente.UpdateClienteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cliente_Controller.ClientesController",
+    "Method": "Delete",
+    "RelativePath": "api/Clientes/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cuota_Poliza_Controller.CuotasPolizaController",
+    "Method": "GetAll",
+    "RelativePath": "api/CuotasPoliza",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cuota_Poliza_Controller.CuotasPolizaController",
+    "Method": "Create",
+    "RelativePath": "api/CuotasPoliza",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Cuota_poliza.CreateCuotaPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cuota_Poliza_Controller.CuotasPolizaController",
+    "Method": "GetById",
+    "RelativePath": "api/CuotasPoliza/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cuota_Poliza_Controller.CuotasPolizaController",
+    "Method": "Update",
+    "RelativePath": "api/CuotasPoliza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Cuota_poliza.UpdateCuotaPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Cuota_Poliza_Controller.CuotasPolizaController",
+    "Method": "Delete",
+    "RelativePath": "api/CuotasPoliza/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Cuota_Controller.EstadosCuotaController",
+    "Method": "GetAll",
+    "RelativePath": "api/EstadosCuota",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Cuota_Controller.EstadosCuotaController",
+    "Method": "Create",
+    "RelativePath": "api/EstadosCuota",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_cuota.CreateEstadoCuotaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Cuota_Controller.EstadosCuotaController",
+    "Method": "GetById",
+    "RelativePath": "api/EstadosCuota/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Cuota_Controller.EstadosCuotaController",
+    "Method": "Update",
+    "RelativePath": "api/EstadosCuota/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_cuota.UpdateEstadoCuotaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Cuota_Controller.EstadosCuotaController",
+    "Method": "Delete",
+    "RelativePath": "api/EstadosCuota/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Poliza_Controller.EstadosPolizaController",
+    "Method": "GetAll",
+    "RelativePath": "api/EstadosPoliza",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Poliza_Controller.EstadosPolizaController",
+    "Method": "Create",
+    "RelativePath": "api/EstadosPoliza",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_poliza.CreateEstadoPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Poliza_Controller.EstadosPolizaController",
+    "Method": "GetById",
+    "RelativePath": "api/EstadosPoliza/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Poliza_Controller.EstadosPolizaController",
+    "Method": "Update",
+    "RelativePath": "api/EstadosPoliza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_poliza.UpdateEstadoPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Poliza_Controller.EstadosPolizaController",
+    "Method": "Delete",
+    "RelativePath": "api/EstadosPoliza/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Siniestro_Controller.EstadosSiniestroController",
+    "Method": "GetAll",
+    "RelativePath": "api/EstadosSiniestro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Siniestro_Controller.EstadosSiniestroController",
+    "Method": "Create",
+    "RelativePath": "api/EstadosSiniestro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_siniestro.CreateEstadoSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Siniestro_Controller.EstadosSiniestroController",
+    "Method": "GetById",
+    "RelativePath": "api/EstadosSiniestro/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Siniestro_Controller.EstadosSiniestroController",
+    "Method": "Update",
+    "RelativePath": "api/EstadosSiniestro/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Estado_siniestro.UpdateEstadoSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Estado_Siniestro_Controller.EstadosSiniestroController",
+    "Method": "Delete",
+    "RelativePath": "api/EstadosSiniestro/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Importacion_Controller.ImportacionController",
+    "Method": "ImportarMarcasYModelos",
+    "RelativePath": "api/Importacion/marcas-modelos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Marca_Controller.MarcasController",
+    "Method": "GetAll",
+    "RelativePath": "api/Marcas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Marca_Controller.MarcasController",
+    "Method": "Create",
+    "RelativePath": "api/Marcas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Marca.CreateMarcaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Marca_Controller.MarcasController",
+    "Method": "GetById",
+    "RelativePath": "api/Marcas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Marca_Controller.MarcasController",
+    "Method": "Update",
+    "RelativePath": "api/Marcas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Marca.UpdateMarcaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Marca_Controller.MarcasController",
+    "Method": "Delete",
+    "RelativePath": "api/Marcas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Modelo_Controller.ModelosController",
+    "Method": "GetAll",
+    "RelativePath": "api/Modelos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Modelo_Controller.ModelosController",
+    "Method": "Create",
+    "RelativePath": "api/Modelos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Modelo.CreateModeloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Modelo_Controller.ModelosController",
+    "Method": "GetById",
+    "RelativePath": "api/Modelos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Modelo_Controller.ModelosController",
+    "Method": "Update",
+    "RelativePath": "api/Modelos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Modelo.UpdateModeloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Modelo_Controller.ModelosController",
+    "Method": "Delete",
+    "RelativePath": "api/Modelos/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Poliza_Controller.PolizasController",
+    "Method": "GetAll",
+    "RelativePath": "api/Polizas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Poliza_Controller.PolizasController",
+    "Method": "Create",
+    "RelativePath": "api/Polizas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Poliza.CreatePolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Poliza_Controller.PolizasController",
+    "Method": "GetById",
+    "RelativePath": "api/Polizas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Poliza_Controller.PolizasController",
+    "Method": "Update",
+    "RelativePath": "api/Polizas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Poliza.UpdatePolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Poliza_Controller.PolizasController",
+    "Method": "Delete",
+    "RelativePath": "api/Polizas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Siniestro_Controller.SiniestrosController",
+    "Method": "GetAll",
+    "RelativePath": "api/Siniestros",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Siniestro_Controller.SiniestrosController",
+    "Method": "Create",
+    "RelativePath": "api/Siniestros",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Siniestro.CreateSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Siniestro_Controller.SiniestrosController",
+    "Method": "GetById",
+    "RelativePath": "api/Siniestros/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Siniestro_Controller.SiniestrosController",
+    "Method": "Update",
+    "RelativePath": "api/Siniestros/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Siniestro.UpdateSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Siniestro_Controller.SiniestrosController",
+    "Method": "Delete",
+    "RelativePath": "api/Siniestros/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Cobertura_Controller.TiposCoberturaController",
+    "Method": "GetAll",
+    "RelativePath": "api/TiposCobertura",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Cobertura_Controller.TiposCoberturaController",
+    "Method": "Create",
+    "RelativePath": "api/TiposCobertura",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_cobertura.CreateTipoCoberturaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Cobertura_Controller.TiposCoberturaController",
+    "Method": "GetById",
+    "RelativePath": "api/TiposCobertura/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Cobertura_Controller.TiposCoberturaController",
+    "Method": "Update",
+    "RelativePath": "api/TiposCobertura/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_cobertura.UpdateTipoCoberturaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Cobertura_Controller.TiposCoberturaController",
+    "Method": "Delete",
+    "RelativePath": "api/TiposCobertura/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Poliza_Controller.TiposPolizaController",
+    "Method": "GetAll",
+    "RelativePath": "api/TiposPoliza",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Poliza_Controller.TiposPolizaController",
+    "Method": "Create",
+    "RelativePath": "api/TiposPoliza",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_poliza.CreateTipoPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Poliza_Controller.TiposPolizaController",
+    "Method": "GetById",
+    "RelativePath": "api/TiposPoliza/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Poliza_Controller.TiposPolizaController",
+    "Method": "Update",
+    "RelativePath": "api/TiposPoliza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_poliza.UpdateTipoPolizaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Poliza_Controller.TiposPolizaController",
+    "Method": "Delete",
+    "RelativePath": "api/TiposPoliza/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Seguro_Controller.TiposSeguroController",
+    "Method": "GetAll",
+    "RelativePath": "api/TiposSeguro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Seguro_Controller.TiposSeguroController",
+    "Method": "Create",
+    "RelativePath": "api/TiposSeguro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_seguro.CreateTipoSeguroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Seguro_Controller.TiposSeguroController",
+    "Method": "GetById",
+    "RelativePath": "api/TiposSeguro/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Seguro_Controller.TiposSeguroController",
+    "Method": "Update",
+    "RelativePath": "api/TiposSeguro/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_seguro.UpdateTipoSeguroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Seguro_Controller.TiposSeguroController",
+    "Method": "Delete",
+    "RelativePath": "api/TiposSeguro/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Siniestro_Controller.TiposSiniestroController",
+    "Method": "GetAll",
+    "RelativePath": "api/TiposSiniestro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Siniestro_Controller.TiposSiniestroController",
+    "Method": "Create",
+    "RelativePath": "api/TiposSiniestro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_siniestro.CreateTipoSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Siniestro_Controller.TiposSiniestroController",
+    "Method": "GetById",
+    "RelativePath": "api/TiposSiniestro/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Siniestro_Controller.TiposSiniestroController",
+    "Method": "Update",
+    "RelativePath": "api/TiposSiniestro/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_siniestro.UpdateTipoSiniestroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Siniestro_Controller.TiposSiniestroController",
+    "Method": "Delete",
+    "RelativePath": "api/TiposSiniestro/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Vehiculo_Controller.TiposVehiculoController",
+    "Method": "GetAll",
+    "RelativePath": "api/TiposVehiculo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Vehiculo_Controller.TiposVehiculoController",
+    "Method": "Create",
+    "RelativePath": "api/TiposVehiculo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_vehiculo.CreateTipoVehiculoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Vehiculo_Controller.TiposVehiculoController",
+    "Method": "GetById",
+    "RelativePath": "api/TiposVehiculo/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Vehiculo_Controller.TiposVehiculoController",
+    "Method": "Update",
+    "RelativePath": "api/TiposVehiculo/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Tipo_vehiculo.UpdateTipoVehiculoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Tipo_Vehiculo_Controller.TiposVehiculoController",
+    "Method": "Delete",
+    "RelativePath": "api/TiposVehiculo/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Vehiculo_Controller.VehiculosController",
+    "Method": "GetAll",
+    "RelativePath": "api/Vehiculos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Vehiculo_Controller.VehiculosController",
+    "Method": "Create",
+    "RelativePath": "api/Vehiculos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Vehiculo.VehiculoCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Vehiculo_Controller.VehiculosController",
+    "Method": "GetById",
+    "RelativePath": "api/Vehiculos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Vehiculo_Controller.VehiculosController",
+    "Method": "Update",
+    "RelativePath": "api/Vehiculos/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Application.Dtos.Vehiculo.VehiculoUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Seguros.Controllers.Vehiculo_Controller.VehiculosController",
+    "Method": "Delete",
+    "RelativePath": "api/Vehiculos/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

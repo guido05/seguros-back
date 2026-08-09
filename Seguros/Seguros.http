@@ -1,0 +1,6 @@
+@Seguros_HostAddress = http://localhost:5264
+
+GET {{Seguros_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

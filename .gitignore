@@ -1,0 +1,10 @@
+*.bin
+Seguros/.vs/
+Seguros/Application/bin/
+Seguros/Application/obj/
+Seguros/Domain/bin/
+Seguros/Domain/obj/
+Seguros/Infrastructure/bin/
+Seguros/Infrastructure/obj/
+Seguros/Seguros/bin/
+Seguros/Seguros/obj/
