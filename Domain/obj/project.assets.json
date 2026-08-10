@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Domain\\Domain.csproj",
+      "projectUniqueName": "D:\\Seguros\\backend\\Domain\\Domain.csproj",
       "projectName": "Domain",
-      "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Domain\\Domain.csproj",
+      "projectPath": "D:\\Seguros\\backend\\Domain\\Domain.csproj",
       "packagesPath": "C:\\Users\\NoxiePC\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Domain\\obj\\",
+      "outputPath": "D:\\Seguros\\backend\\Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

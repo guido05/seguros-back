@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bqLjsnfvkSo=",
+  "dgSpecHash": "9rI3vNEgsl0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\Application.csproj",
+  "projectFilePath": "D:\\Seguros\\backend\\Application\\Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NoxiePC\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.1\\microsoft.extensions.dependencyinjection.abstractions.8.0.1.nupkg.sha512"
   ],

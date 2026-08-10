@@ -82,11 +82,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\Application.csproj",
+      "projectUniqueName": "D:\\Seguros\\backend\\Application\\Application.csproj",
       "projectName": "Application",
-      "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\Application.csproj",
+      "projectPath": "D:\\Seguros\\backend\\Application\\Application.csproj",
       "packagesPath": "C:\\Users\\NoxiePC\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\obj\\",
+      "outputPath": "D:\\Seguros\\backend\\Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -108,8 +108,8 @@
           "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Domain\\Domain.csproj": {
-              "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Domain\\Domain.csproj"
+            "D:\\Seguros\\backend\\Domain\\Domain.csproj": {
+              "projectPath": "D:\\Seguros\\backend\\Domain\\Domain.csproj"
             }
           }
         }

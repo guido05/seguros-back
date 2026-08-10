@@ -22,3 +22,15 @@ C:\Users\NoxiePC\Documents\Proyectos\new-level\Seguros-back\Seguros\Domain\obj\D
 C:\Users\NoxiePC\Documents\Proyectos\new-level\Seguros-back\Seguros\Domain\obj\Debug\net8.0\refint\Domain.dll
 C:\Users\NoxiePC\Documents\Proyectos\new-level\Seguros-back\Seguros\Domain\obj\Debug\net8.0\Domain.pdb
 C:\Users\NoxiePC\Documents\Proyectos\new-level\Seguros-back\Seguros\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\Seguros\backend\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Seguros\backend\Domain\bin\Debug\net8.0\Domain.dll
+D:\Seguros\backend\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.dll
+D:\Seguros\backend\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Seguros\backend\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Seguros\backend\Domain\obj\Debug\net8.0\ref\Domain.dll

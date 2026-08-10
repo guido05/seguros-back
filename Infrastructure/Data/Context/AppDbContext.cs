@@ -136,7 +136,7 @@ namespace Infrastructure.Data.Context
             );
 
             modelBuilder.Entity<SiniestroEntity>().HasIndex(s => s.NroExpediente).IsUnique()
-                .HasFilter("NroExpediente IS NOT NULL");
+    .HasFilter("\"NroExpediente\" IS NOT NULL");
             modelBuilder.Entity<ReferenciaExterna>().HasIndex(r => new { r.Origen, r.TipoEntidad, r.ExternalId }).IsUnique();
             modelBuilder.Entity<PolizaEntity>().HasIndex(p => p.NroPoliza).IsUnique();
             modelBuilder.Entity<CuotaPolizaEntity>().HasIndex(c => new { c.PolizaId, c.NroCuota }).IsUnique();

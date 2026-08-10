@@ -3464,11 +3464,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Seguros\\Seguros.csproj",
+      "projectUniqueName": "D:\\Seguros\\backend\\Seguros\\Seguros.csproj",
       "projectName": "Seguros",
-      "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Seguros\\Seguros.csproj",
+      "projectPath": "D:\\Seguros\\backend\\Seguros\\Seguros.csproj",
       "packagesPath": "C:\\Users\\NoxiePC\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Seguros\\obj\\",
+      "outputPath": "D:\\Seguros\\backend\\Seguros\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3490,11 +3490,11 @@
           "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\Application.csproj": {
-              "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Application\\Application.csproj"
+            "D:\\Seguros\\backend\\Application\\Application.csproj": {
+              "projectPath": "D:\\Seguros\\backend\\Application\\Application.csproj"
             },
-            "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Infrastructure\\Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\NoxiePC\\Documents\\Proyectos\\new-level\\Seguros-back\\Seguros\\Infrastructure\\Infrastructure.csproj"
+            "D:\\Seguros\\backend\\Infrastructure\\Infrastructure.csproj": {
+              "projectPath": "D:\\Seguros\\backend\\Infrastructure\\Infrastructure.csproj"
             }
           }
         }
